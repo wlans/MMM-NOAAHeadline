@@ -1,0 +1,22 @@
+/* Change these in MagicMirror's css/custom.css */
+.MMM-NOAAHeadline {
+  --noaa-headline-size: 28px;
+  --noaa-headline-width: 1000px;
+  --noaa-headline-align: center;
+}
+
+.noaa-headline {
+  max-width: var(--noaa-headline-width);
+  margin: 0 auto;
+  text-align: var(--noaa-headline-align);
+}
+
+.noaa-headline-text {
+  font-size: var(--noaa-headline-size);
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.noaa-headline-details {
+  margin-top: 6px;
+}

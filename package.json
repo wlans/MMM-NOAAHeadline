@@ -1,0 +1,25 @@
+{
+  "name": "mmm-noaaheadline",
+  "version": "1.0.0",
+  "description": "MagicMirror² module: the next days' weather in a sentence or two, from NOAA's own forecast discussion",
+  "main": "MMM-NOAAHeadline.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wlans/MMM-NOAAHeadline.git"
+  },
+  "keywords": [
+    "magicmirror",
+    "MagicMirror",
+    "weather",
+    "noaa",
+    "nws",
+    "forecast"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/headline.test.js test/noaa.test.js"
+  }
+}
